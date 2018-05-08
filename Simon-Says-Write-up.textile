@@ -14,4 +14,4 @@ Simon Says Final Project Write Up**
 	Although I couldn’t get the game fully functioning I think I learned a lot about working with sketch. The circuit was correct as to how the game is setup my issues were with improving my code to make the game work properly. I could have implemented a standby to deal with the infinite loop that sketch uses. The various tools used for the project had different strengths. Tinkercad is very helpful as a simulation tool and makes fixing mistakes much easier before actually building the circuit. Unfortunately, a schematic can’t be made using Tinkercad so that’s where Fritzing can be utilized as it can be used to build a circuit just the Tinkercad that then converts into a schematic and gives a parts list as well. In conclusion I believed I learned a lot from this project even though I had difficulty in completing it.
 
 **Tinkercad Diagram**
-!tinkercad.png!
+!tinkercad.PNG!
