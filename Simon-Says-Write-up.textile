@@ -15,3 +15,12 @@ Simon Says Final Project Write Up**
 
 **Tinkercad Diagram**
 !tinkercad.PNG!
+
+**Fritzing Schematic**
+!schem.PNG!
+
+**Fritzing Assembly List**
+!Alist.PNG!
+
+**Fritzing Shopping List**
+!Slist.PNG!
