@@ -32,5 +32,5 @@ Simon Says Final Project Write Up**
 !randomLights.PNG!
 
 **Random Led Explained**
-This code snip-it is how LED's are randomly chosen to blink it first randomly generates a number that is 0,1,2 and stores it in an array. Then the random lights function above is called reads the array at each index and what ever value is read it blinks to the corresponding led. for example if the value in position 3 of the array is 0 then the blue led will blink.
+This code snip-it is how LED's are randomly chosen to blink, it first randomly generates a number that is 0,1,2 and stores it in an array. Then the random lights function above is called and reads the array at each index and what ever value is it reads it then the corresponding LED blinks. For example if the value in position 3 of the array is 0 then the blue led will blink. Every time the program is ran the array will be different. 
 !code.PNG!
