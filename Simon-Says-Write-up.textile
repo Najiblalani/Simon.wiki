@@ -24,3 +24,10 @@ Simon Says Final Project Write Up**
 
 **Fritzing Shopping List**
 !Slist.PNG!
+
+**Player Input Function**
+!playerInput.PNG!
+
+**Random Lights Function**
+!randomLights.PNG!
+
