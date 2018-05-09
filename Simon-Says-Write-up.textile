@@ -17,7 +17,7 @@ Simon Says Final Project Write Up**
 !tinkercad.PNG!
 
 **Fritzing Schematic**
-!schem2.PNG!
+!schem.PNG!
 
 **Fritzing Assembly List**
 !Alist.PNG!
