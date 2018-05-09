@@ -5,7 +5,7 @@ ICEN 150
 May 6th, 2018
 Simon Says Final Project Write Up**
 
-	The project was to recreate the classic game of Simon says using the Arduino. The game works based on levels, on the first level one of four lights blinks and the player must press the correct button that blinks. Depending on what level your one that’s how many lights blink in a random order. So, if you’re on level five, 5 lights will blink and then the user must press the buttons in the right order that were played. Building a circuit with LED's and buttons and writing code using the Arduino the game can be made.
+	The project was to recreate the classic game of Simon says using the Arduino. The game works based on levels, on the first level one of four lights blinks and the player must press the correct button that blinks. Depending on what level your on that’s how many lights blink in a random order. So, if you’re on level five, 5 lights will blink and then the user must press the buttons in the right order that were played. Building a circuit with LED's and buttons and writing code using the Arduino the game can be made.
 
 	The project I built doesn’t completely function like the full game as I ran into issues that are discussed in the next paragraph. The circuit is made with 3 LED's and 3 buttons with 6 resistors and a buzzer as seen in the schematics and Tinkercad images. For the resistors there are 3 10k ohm resistors for the buttons and 3 330 ohm resistors for the LED's. I have two functions in my code. The first function plays 5 random LED's while the second reads if buttons are being pressed and lights up the corresponding LED along with its specific sound. The two functions can be seen in the code section labeled as playerInput and randomLights.
     
